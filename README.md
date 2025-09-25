@@ -1,8 +1,7 @@
 
 ---
 
-## 🚀 Project 2: **Weather App (API-based)**
-**Why:** Shows you can **work with APIs** and handle async code.  
+## 🚀 Project 2: **Weather App (API-based)** 
 **Tech:** React + OpenWeather API  
 
 **Features:**
