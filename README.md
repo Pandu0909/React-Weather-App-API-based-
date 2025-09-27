@@ -1,7 +1,7 @@
 
 ---
 
-## 🚀 Project 2: **Weather App (API-based)** 
+## 🚀 Project 2: **Weather App (API-based )** 
 **Tech:** React + OpenWeather API  
 
 **Features:**
